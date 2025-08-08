@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cálculo de Áreas</title>
+    <script language="JavaScript1.3">
+        // Función para calcular el área de un círculo
+        function calcularAreaCirculo(radio) {
+            // Usamos Math.PI como atributo y Math.pow como método
+            // para calcular el área del círculo (π * r²)
+            return Math.PI * Math.pow(radio, 2);
+        }
+
+        // Función para mostrar los resultados
+        function mostrarResultados() {
+            // Radio fijo de 12 cm
+            var radio = 12;
+            var area = calcularAreaCirculo(radio);
+            
+            document.write("<h2>Cálculo del Área de un Círculo</h2>");
+            document.write("<p>Radio del círculo: " + radio + " cm</p>");
+            document.write("<p>Área del círculo: " + area.toFixed(2) + " cm²</p>");
+        }
+    </script>
+</head>
+<body onload="mostrarResultados()">
+    <!-- El contenido se generará dinámicamente mediante JavaScript -->
+</body>
+</html>

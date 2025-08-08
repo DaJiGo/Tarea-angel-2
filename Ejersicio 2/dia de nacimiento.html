@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+<TITLE>Día de nacimiento</TITLE>
+<SCRIPT language="JavaScript1.3">
+/* Definición de la función que calcula el dia*/
+function calculodia(z)
+{
+    fecha = new Date(z);
+    return fecha.getDay(); // Devuelve el número del día de la semana (0-6)
+}
+
+//Función constructora del objeto datos
+function datos (a,b,c,d)
+{
+    this.x=a;
+    this.y=b;
+    this.z=c;
+    /*El argumento dia recibe el valor devuelto por la función calculodia */
+    this.dia=calculodia(d); // Llamamos a la función calculodia con el parámetro d
+}
+
+dias=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+
+/* Instanciación del objeto mio, cuyos atributos contienen mis nombres,
+apellidos, ciudad y fecha de nacimiento respectivamente */
+mio = new datos("Juan", "Pérez García", "Madrid", "April 14, 1990");
+/* Recuerde que mes corresponde al nombre del mes en inglés, por ejemplo
+April y día y año son expresiones numéricas, por ejemplo, 6 y 1968*/
+
+document.write("Me llamo " + mio.x + " " + mio.y + " soy de " + mio.z + " y nací un día " + dias[mio.dia]);
+</SCRIPT>
+</HEAD>
+<BODY>
+</BODY>
+</HTML>
